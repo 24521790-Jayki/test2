@@ -1,0 +1,17 @@
+D:\TestLTMCB.2\StockServer\obj\Debug\StockServer.csproj.AssemblyReference.cache
+D:\TestLTMCB.2\StockServer\obj\Debug\StockServer.ServerForm.resources
+D:\TestLTMCB.2\StockServer\obj\Debug\StockServer.Properties.Resources.resources
+D:\TestLTMCB.2\StockServer\obj\Debug\StockServer.csproj.GenerateResource.cache
+D:\TestLTMCB.2\StockServer\obj\Debug\StockServer.csproj.CoreCompileInputs.cache
+D:\TestLTMCB.2\StockServer\bin\Debug\StockServer.exe.config
+D:\TestLTMCB.2\StockServer\bin\Debug\StockServer.exe
+D:\TestLTMCB.2\StockServer\bin\Debug\StockServer.pdb
+D:\TestLTMCB.2\StockServer\bin\Debug\Newtonsoft.Json.dll
+D:\TestLTMCB.2\StockServer\bin\Debug\StockShared.dll
+D:\TestLTMCB.2\StockServer\bin\Debug\StockShared.pdb
+D:\TestLTMCB.2\StockServer\bin\Debug\StockShared.dll.config
+D:\TestLTMCB.2\StockServer\bin\Debug\Newtonsoft.Json.xml
+D:\TestLTMCB.2\StockServer\obj\Debug\StockSer.AC2F5FE1.Up2Date
+D:\TestLTMCB.2\StockServer\obj\Debug\StockServer.exe
+D:\TestLTMCB.2\StockServer\obj\Debug\StockServer.pdb
+D:\TestLTMCB.2\StockServer\obj\Debug\StockServer.exe.config

@@ -1,0 +1,17 @@
+D:\TestLTMCB.2\StockClient\obj\Debug\StockClient.csproj.AssemblyReference.cache
+D:\TestLTMCB.2\StockClient\obj\Debug\StockClient.ClientForm.resources
+D:\TestLTMCB.2\StockClient\obj\Debug\StockClient.Properties.Resources.resources
+D:\TestLTMCB.2\StockClient\obj\Debug\StockClient.csproj.GenerateResource.cache
+D:\TestLTMCB.2\StockClient\obj\Debug\StockClient.csproj.CoreCompileInputs.cache
+D:\TestLTMCB.2\StockClient\bin\Debug\StockClient.exe.config
+D:\TestLTMCB.2\StockClient\bin\Debug\StockClient.exe
+D:\TestLTMCB.2\StockClient\bin\Debug\StockClient.pdb
+D:\TestLTMCB.2\StockClient\bin\Debug\Newtonsoft.Json.dll
+D:\TestLTMCB.2\StockClient\bin\Debug\StockShared.dll
+D:\TestLTMCB.2\StockClient\bin\Debug\StockShared.pdb
+D:\TestLTMCB.2\StockClient\bin\Debug\StockShared.dll.config
+D:\TestLTMCB.2\StockClient\bin\Debug\Newtonsoft.Json.xml
+D:\TestLTMCB.2\StockClient\obj\Debug\StockCli.2A1A75A6.Up2Date
+D:\TestLTMCB.2\StockClient\obj\Debug\StockClient.exe
+D:\TestLTMCB.2\StockClient\obj\Debug\StockClient.pdb
+D:\TestLTMCB.2\StockClient\obj\Debug\StockClient.exe.config

@@ -1,0 +1,10 @@
+D:\TestLTMCB.2\StockShared\obj\Debug\StockShared.csproj.AssemblyReference.cache
+D:\TestLTMCB.2\StockShared\obj\Debug\StockShared.csproj.CoreCompileInputs.cache
+D:\TestLTMCB.2\StockShared\bin\Debug\StockShared.dll.config
+D:\TestLTMCB.2\StockShared\bin\Debug\StockShared.dll
+D:\TestLTMCB.2\StockShared\bin\Debug\StockShared.pdb
+D:\TestLTMCB.2\StockShared\bin\Debug\Newtonsoft.Json.dll
+D:\TestLTMCB.2\StockShared\bin\Debug\Newtonsoft.Json.xml
+D:\TestLTMCB.2\StockShared\obj\Debug\StockSha.7ED32D3E.Up2Date
+D:\TestLTMCB.2\StockShared\obj\Debug\StockShared.dll
+D:\TestLTMCB.2\StockShared\obj\Debug\StockShared.pdb
